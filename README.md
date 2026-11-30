@@ -2,6 +2,12 @@
 
 <img width="729" height="517" alt="Screenshot 2026-11-30 160244" src="https://github.com/user-attachments/assets/b60aa2c6-282c-4148-8555-24654d69d39b" />
 
+<img width="707" height="515" alt="Screenshot 2026-11-30 192721" src="https://github.com/user-attachments/assets/a8c0285c-3ea1-46d4-b6a4-66bcf6236594" />
+
+<img width="695" height="549" alt="Screenshot 2026-11-30 191339" src="https://github.com/user-attachments/assets/c5cd5c1f-c7cc-410b-8f5f-286e605ecb57" />
+
+<img width="721" height="545" alt="Screenshot 2026-11-30 190900" src="https://github.com/user-attachments/assets/49a19c57-2cc4-449a-a145-34547682bfae" />
+
 ## Project Overview
 
 This project focuses on analyzing student performance using Python, Pandas, and Matplotlib.
