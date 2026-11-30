@@ -1,5 +1,7 @@
 # Student Performance Data Analysis Using Python
 
+<img width="729" height="517" alt="Screenshot 2026-11-30 160244" src="https://github.com/user-attachments/assets/b60aa2c6-282c-4148-8555-24654d69d39b" />
+
 ## Project Overview
 
 This project focuses on analyzing student performance using Python, Pandas, and Matplotlib.
