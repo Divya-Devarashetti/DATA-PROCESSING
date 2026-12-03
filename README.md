@@ -31,7 +31,7 @@ It collects student information, explores the dataset, handles missing values, t
 - Python
 - Pandas
 - Matplotlib
-- VS Code
+- Jupyter Notebook
 
 ## Project Structure
 
